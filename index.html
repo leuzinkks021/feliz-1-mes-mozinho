@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gabriela ♡</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#fff0f5;font-family:Georgia,serif;color:#d81b60;text-align:center;height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;overflow:hidden}
+  h1{font-size:2.2rem;margin:8px 0;color:#ff1493}
+  p{font-size:1.25rem;line-height:1.5;max-width:88%;margin:10px 0}
+  button{background:#ff69b4;color:#fff;border:none;padding:12px 40px;font-size:1.4rem;border-radius:50px;margin-top:20px;cursor:pointer}
+  button:active{transform:scale(0.95)}
+  .final{font-size:3rem;margin:15px 0}
+  .heart{font-size:6rem;animation:boom 1.5s forwards}
+  .rain{position:fixed;top:-10vh;font-size:2rem;animation:rain 4s linear infinite;pointer-events:none}
+  @keyframes boom{0%{transform:scale(0)}60%{transform:scale(1.3)}100%{transform:scale(0)}}
+  @keyframes rain{to{transform:translateY(110vh)}}
+</style>
+</head>
+<body>
+
+<audio autoplay loop><source src="https://files.catbox.moe/8r2v3e.mp3" type="audio/mpeg"></audio>
+
+<div id="p1">
+  <h1>Oi meu amor ♡</h1>
+  <button onclick="n(2)">Oiii ❤️</button>
+</div>
+
+<div id="p2" style="display:none">
+  <h1>Desde o dia que te conheci...</h1>
+  <p>meu mundo ficou mil vezes mais bonito e feliz.<br>Você trouxe paz, carinho e um amor que eu nem imaginava.<br>Te amo demais, Gabriela ♡</p>
+  <button onclick="n(3)">Continuar ❤️</button>
+</div>
+
+<div id="p3" style="display:none">
+  <h1>Saiba que eu te amo muito...</h1>
+  <p>e que você faz um bem gigante pra minha vida.<br>Você me entende, me apoia e me faz rir todo dia.<br>Esses 30 dias foram os melhores da minha vida.</p>
+  <button onclick="n(4)">Continuar ❤️</button>
+</div>
+
+<div id="p4" style="display:none">
+  <h1>Você é tudo pra mim</h1>
+  <p>Que venha mais meses, anos, décadas…<br>pra sempre do seu lado ♡</p>
+  <button onclick="n(5)">Continuar ❤️</button>
+</div>
+
+<div id="p5" style="display:none">
+  <div class="heart">💖</div>
+  <h1 class="final">EU TE AMO<br>GABRIELA</h1>
+  <p class="final">FELIZ 1 MÊS ♡</p>
+</div>
+
+<script>
+function n(x){document.getElementById('p'+(x-1)).style.display='none';document.getElementById('p'+x).style.display='block';if(x==5)setTimeout(c,1500)}
+function c(){setInterval(()=>{let e=document.createElement('div');e.className='rain';e.innerText=['❤️','💖','💋','🦋','✨'][Math.floor(Math.random()*5)];e.style.left=Math.random()*100+'vw';document.body.appendChild(e);setTimeout(()=>e.remove(),4000)},150)}
+</script>
+</body>
+</html>
